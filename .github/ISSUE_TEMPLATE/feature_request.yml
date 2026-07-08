@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a new weather, radar, camera, or operations feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What would this help users do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: textarea
+    id: data
+    attributes:
+      label: Data source
+      description: Link any public feed, API, or documentation that could power this feature.

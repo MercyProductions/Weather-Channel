@@ -1,0 +1,17 @@
+{
+  "name": "NimbusCast Weather",
+  "short_name": "NimbusCast",
+  "description": "Premium weather dashboard with real forecasts, radar, alerts, air quality, favorites, and city comparison.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#061018",
+  "theme_color": "#07131b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

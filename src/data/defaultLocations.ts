@@ -1,0 +1,86 @@
+import type { WeatherLocation } from '../types/weather'
+
+export const DEFAULT_LOCATION: WeatherLocation = {
+  id: '41.8781,-87.6298',
+  name: import.meta.env.VITE_DEFAULT_CITY || 'Chicago',
+  admin1: 'Illinois',
+  country: 'United States',
+  countryCode: 'US',
+  latitude: Number(import.meta.env.VITE_DEFAULT_LAT || 41.8781),
+  longitude: Number(import.meta.env.VITE_DEFAULT_LON || -87.6298),
+  timezone: import.meta.env.VITE_DEFAULT_TIMEZONE || 'America/Chicago',
+  source: 'seed',
+}
+
+export const STARTER_FAVORITES: WeatherLocation[] = [
+  DEFAULT_LOCATION,
+  {
+    id: '36.1627,-86.7816',
+    name: 'Nashville',
+    admin1: 'Tennessee',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 36.1627,
+    longitude: -86.7816,
+    timezone: 'America/Chicago',
+    source: 'seed',
+  },
+  {
+    id: '39.7392,-104.9903',
+    name: 'Denver',
+    admin1: 'Colorado',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 39.7392,
+    longitude: -104.9903,
+    timezone: 'America/Denver',
+    source: 'seed',
+  },
+  {
+    id: '28.5383,-81.3792',
+    name: 'Orlando',
+    admin1: 'Florida',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 28.5383,
+    longitude: -81.3792,
+    timezone: 'America/New_York',
+    source: 'seed',
+  },
+]
+
+export const DEFAULT_COMPARE_LOCATIONS: WeatherLocation[] = [
+  {
+    id: '40.7128,-74.0060',
+    name: 'New York',
+    admin1: 'New York',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 40.7128,
+    longitude: -74.006,
+    timezone: 'America/New_York',
+    source: 'seed',
+  },
+  {
+    id: '47.6062,-122.3321',
+    name: 'Seattle',
+    admin1: 'Washington',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 47.6062,
+    longitude: -122.3321,
+    timezone: 'America/Los_Angeles',
+    source: 'seed',
+  },
+  {
+    id: '25.7617,-80.1918',
+    name: 'Miami',
+    admin1: 'Florida',
+    country: 'United States',
+    countryCode: 'US',
+    latitude: 25.7617,
+    longitude: -80.1918,
+    timezone: 'America/New_York',
+    source: 'seed',
+  },
+]
